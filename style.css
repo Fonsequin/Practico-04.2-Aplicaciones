@@ -1,0 +1,58 @@
+/* Titulo principal con ID */
+#titulo-principal {
+    color: rgb(0, 158, 124);
+    text-align: center;
+    font-family: "Verdana", sans-serif;
+    font-size: 32px;
+}
+
+/* Nombre del juego con clase */
+.nombre-juego {
+    color: rgb(194, 0, 0);
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Descripciones */
+.description {
+    background-color: #f0f0ff;
+    padding: 15px;
+    font-size: 16px;
+    border-left: 4px solid #9ecaf9;
+    margin: 10px;
+}
+
+/* Subtítulo */
+.subtitulo {
+    font-size: 20px;
+    color: #000133;
+    margin-top: 30px;
+}
+
+/* Lista */
+ul {
+    background-color: #ffd8d8;
+    padding: 30px;
+    border: 2px dashed #cc4b00;
+}
+
+/* Firma */
+.firma {
+    text-align: right;
+    font-style: italic;
+    color: #555;
+    font-size: 14px;
+}
+
+.pollo{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.infoo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
